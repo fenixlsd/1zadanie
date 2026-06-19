@@ -41,23 +41,7 @@ public class BankAccount {
         return true;
     }
 
-    public String getOwnerName() {
-        return ownerName;
-    }
-
     public int getBalance() {
         return balance;
-    }
-
-    public LocalDateTime getOpeningDate() {
-        return openingDate;
-    }
-
-    public boolean isBlocked() {
-        return blocked;
-    }
-
-    public void setBlocked(boolean blocked) {
-        this.blocked = blocked;
     }
 }
